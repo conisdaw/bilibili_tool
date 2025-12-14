@@ -1,0 +1,51 @@
+{
+  "wantWatch": [],
+  "watching": [
+    {
+      "title": "大猫",
+      "type": "纪录片",
+      "area": "英国",
+      "cover": "https://i0.hdslb.com/bfs/bangumi/image/ad53b731909d8bab1841357767bcc3e4347aa9d3.png@450w_600h.jpg",
+      "totalCount": "全12话",
+      "id": 0,
+      "follow": "38.3万",
+      "view": "1409.2万",
+      "danmaku": "6.4万",
+      "coin": "5.1万",
+      "score": "9.9",
+      "des": "一个家族，40种不同面孔！将有非洲狮、虎、美洲豹、金钱豹、猎豹、云豹、雪豹、美洲狮、猞猁、豹猫、虎猫、渔猫、黑足猫、兔狲、薮猫、沙漠猫…等等很多野生猫科动物纷纷出镜！"
+    }
+  ],
+  "watched": [
+    {
+      "title": "命运之夜——天之杯：恶兆之花",
+      "type": "电影",
+      "area": "日本",
+      "cover": "https://i0.hdslb.com/bfs/bangumi/8cb95a71ddd461bcd31cbb75b6c1449570fd24ff.jpg",
+      "totalCount": "全1集",
+      "id": 19011368,
+      "follow": "193.0 万",
+      "view": "4612.7 万",
+      "danmaku": "38.6 万",
+      "coin": "15.6 万",
+      "score": "9.6",
+      "des": "  剧场版动画《命运之夜——天之杯：恶兆之花》是根据TYPE-MOON在2004年制作的游戏《Fate/stay night》中的第三条路线“Heaven\u0027s Feel”改编而成。\n  动画将以间桐樱...",
+      "newEp": 1
+    },
+    {
+      "title": "烟花",
+      "type": "电影",
+      "area": "日本",
+      "cover": "https://i0.hdslb.com/bfs/bangumi/image/74d0d82dd22f1e7104bbdeae9827dc3d08b67bc1.png",
+      "totalCount": "全1集",
+      "id": 28227648,
+      "follow": "125.3 万",
+      "view": "2336.4 万",
+      "danmaku": "23.5 万",
+      "coin": "13.5 万",
+      "score": "8.6",
+      "des": "炎炎夏日，茂下町的烟花大会即将举行。就读于当地高中的及川奈砂（广濑铃 配音）并未沉浸在愉快祥和的气氛之中，她即将随母亲（松隆子 配音）搬家到另一个城市，心中满是失落。在某次即兴的游泳比赛时，奈砂击败同...",
+      "newEp": 1
+    }
+  ]
+}
